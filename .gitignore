@@ -1,0 +1,22 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.report.json
+
+# Jupyter (por si el alumno explora con notebooks)
+.ipynb_checkpoints/
+
+# Editores y SO
+.vscode/
+.idea/
+.DS_Store
+
+# Material interno del profesor (no forma parte de la plantilla)
+GUIA_E2E.md

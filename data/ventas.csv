@@ -1,0 +1,816 @@
+id_pedido,fecha,producto,categoria,ciudad,precio_unitario,cantidad
+PED-00199,2025-07-28,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,5
+PED-00058,2025-10-04,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,5
+PED-00459,2025-09-20,Esterilla de yoga,Deportes,Barcelona,15.99,4
+PED-00688,2025-07-13,Lámpara LED,Hogar,Bilbao,19.99,5
+PED-00236,2025-03-18,Cuaderno A5,Papelería,Valencia,4.99,2
+PED-00182,2025-11-18,Set de bolígrafos,Papelería,Barcelona,7.5,1
+PED-00430,2025-07-10,Cafetera italiana,Hogar,Valencia,34.9,4
+PED-00771,2025-06-16,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,0
+PED-00228,2025-12-05,Lámpara LED,Hogar,Madrid,19.99,2
+PED-00335,2025-04-08,Lámpara LED,Hogar,Madrid,19.99,4
+PED-00542,2025-11-25,Auriculares Bluetooth,Electrónica,Bilbao,29.99,3
+PED-00618,2025-05-29,Ratón inalámbrico,Electrónica,Madrid,24.5,1
+PED-00035,2025-08-28,Bicicleta estática,Deportes,Bilbao,199.0,3
+PED-00739,2025-04-29,Aspiradora de mano,Hogar,Madrid,89.0,3
+PED-00423,2025-10-11,Bicicleta estática,Deportes,Madrid,199.0,4
+PED-00327,2025-03-11,Mancuernas 5kg,Deportes,Sevilla,22.5,4
+PED-00492,2025-01-25,Cafetera italiana,Hogar,Valencia,34.9,3
+PED-00059,2025-08-31,Bicicleta estática,Deportes,Barcelona,199.0,4
+PED-00704,2025-05-06,Bicicleta estática,Deportes,Sevilla,199.0,5
+PED-00225,2025-10-29,Lámpara LED,Hogar,Sevilla,19.99,3
+PED-00632,2025-10-21,Set de bolígrafos,Papelería,Madrid,7.5,3
+PED-00251,2025-07-25,Cuaderno A5,Papelería,Bilbao,4.99,1
+PED-00581,2025-02-26,Cuaderno A5,Papelería,Sevilla,4.99,5
+PED-00559,2025-02-16,Auriculares Bluetooth,Electrónica,Sevilla,29.99,5
+PED-00132,2025-05-27,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00095,2025-05-20,Ratón inalámbrico,Electrónica,Valencia,24.5,5
+PED-00334,2025-07-03,Cuaderno A5,Papelería,Madrid,4.99,4
+PED-00788,2025-04-24,Lámpara LED,Hogar,Bilbao,19.99,5
+PED-00074,2025-06-01,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,1
+PED-00703,2025-06-18,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,4
+PED-00066,2025-08-25,Lámpara LED,Hogar,Barcelona,19.99,1
+PED-00329,2025-03-21,Bicicleta estática,Deportes,Sevilla,199.0,1
+PED-00025,2025-06-11,Auriculares Bluetooth,Electrónica,Sevilla,29.99,3
+PED-00354,2025-06-14,Teclado mecánico,Electrónica,Bilbao,79.9,2
+PED-00443,2025-04-26,Monitor 24 pulgadas,Electrónica,,149.0,2
+PED-00705,2025-12-17,Cuaderno A5,Papelería,Valencia,4.99,3
+PED-00088,2025-04-20,Mancuernas 5kg,Deportes,Bilbao,22.5,3
+PED-00260,2025-03-23,Set de bolígrafos,Papelería,Valencia,7.5,5
+PED-00205,2025-10-09,Set de bolígrafos,Papelería,Valencia,7.5,3
+PED-00341,2025-05-22,Auriculares Bluetooth,Electrónica,Barcelona,29.99,2
+PED-00014,2025-11-18,Lámpara LED,Hogar,Bilbao,19.99,3
+PED-00339,2025-04-17,Mancuernas 5kg,Deportes,,22.5,2
+PED-00758,2025-05-18,Ratón inalámbrico,Electrónica,Valencia,24.5,3
+PED-00149,2025-03-23,Esterilla de yoga,Deportes,Sevilla,15.99,4
+PED-00641,2025-11-02,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00639,2025-08-01,Cafetera italiana,Hogar,Bilbao,34.9,4
+PED-00118,2025-05-14,Teclado mecánico,Electrónica,Barcelona,79.9,5
+PED-00599,2025-09-03,Cafetera italiana,Hogar,Valencia,34.9,5
+PED-00520,2025-05-29,Mancuernas 5kg,Deportes,Valencia,22.5,2
+PED-00167,2025-01-14,Cuaderno A5,Papelería,Madrid,4.99,4
+PED-00526,2025-02-03,Teclado mecánico,Electrónica,Valencia,79.9,4
+PED-00768,2025-04-13,Set de bolígrafos,Papelería,Sevilla,7.5,3
+PED-00181,2025-04-12,Aspiradora de mano,Hogar,Madrid,89.0,5
+PED-00633,2025-07-04,Cuaderno A5,Papelería,Barcelona,4.99,1
+PED-00420,2025-01-20,Esterilla de yoga,Deportes,Madrid,15.99,3
+PED-00543,2025-04-18,Cuaderno A5,Papelería,Bilbao,4.99,4
+PED-00523,2025-05-02,Ratón inalámbrico,Electrónica,Sevilla,24.5,1
+PED-00097,2025-09-08,Mancuernas 5kg,Deportes,Valencia,22.5,1
+PED-00222,2025-03-02,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,4
+PED-00152,2025-02-09,Esterilla de yoga,Deportes,Valencia,15.99,2
+PED-00697,2025-07-04,Lámpara LED,Hogar,Bilbao,19.99,4
+PED-00727,2025-03-29,Set de bolígrafos,Papelería,Madrid,7.5,4
+PED-00453,2025-05-25,Esterilla de yoga,Deportes,Sevilla,15.99,5
+PED-00405,2025-05-05,Teclado mecánico,Electrónica,Sevilla,79.9,5
+PED-00464,2025-02-20,Cafetera italiana,Hogar,Valencia,34.9,2
+PED-00227,2025-02-20,Set de bolígrafos,Papelería,Barcelona,7.5,2
+PED-00547,2025-02-07,Esterilla de yoga,Deportes,Madrid,15.99,2
+PED-00093,2025-12-06,Lámpara LED,Hogar,Madrid,19.99,2
+PED-00442,2025-04-20,Ratón inalámbrico,Electrónica,Valencia,24.5,4
+PED-00553,2025-05-17,Teclado mecánico,Electrónica,Sevilla,79.9,2
+PED-00230,2025-01-02,Ratón inalámbrico,Electrónica,Sevilla,24.5,4
+PED-00038,2025-08-11,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00390,2025-02-26,Aspiradora de mano,Hogar,Valencia,89.0,5
+PED-00719,2025-02-24,Ratón inalámbrico,Electrónica,Madrid,24.5,5
+PED-00624,2025-04-06,Set de bolígrafos,Papelería,Madrid,7.5,3
+PED-00112,2025-08-29,Auriculares Bluetooth,Electrónica,Barcelona,29.99,2
+PED-00701,2025-05-14,Auriculares Bluetooth,Electrónica,Bilbao,29.99,5
+PED-00769,2025-07-23,Ratón inalámbrico,Electrónica,Valencia,24.5,3
+PED-00416,2025-06-11,Cuaderno A5,Papelería,Barcelona,4.99,4
+PED-00196,2025-07-01,Monitor 24 pulgadas,Electrónica,Valencia,149.0,3
+PED-00216,2025-01-07,Teclado mecánico,Electrónica,Bilbao,79.9,3
+PED-00614,2025-11-27,Lámpara LED,Hogar,Madrid,19.99,1
+PED-00195,2025-06-16,Esterilla de yoga,Deportes,Barcelona,15.99,4
+PED-00449,2025-12-13,Cafetera italiana,Hogar,Barcelona,34.9,4
+PED-00299,2025-11-24,Lámpara LED,Hogar,Sevilla,19.99,3
+PED-00279,2025-08-22,Mancuernas 5kg,Deportes,Madrid,22.5,2
+PED-00530,2025-12-15,Esterilla de yoga,Deportes,Bilbao,15.99,3
+PED-00273,2025-06-14,Esterilla de yoga,Deportes,Barcelona,15.99,2
+PED-00645,2025-03-26,Ratón inalámbrico,Electrónica,,24.5,5
+PED-00113,2025-06-29,Esterilla de yoga,Deportes,Valencia,15.99,2
+PED-00575,2025-03-18,Esterilla de yoga,Deportes,Bilbao,15.99,5
+PED-00681,2025-08-31,Mancuernas 5kg,Deportes,Barcelona,22.5,2
+PED-00480,2025-07-19,Auriculares Bluetooth,Electrónica,Sevilla,29.99,1
+PED-00315,2025-02-08,Esterilla de yoga,Deportes,Barcelona,15.99,2
+PED-00491,2025-11-28,Auriculares Bluetooth,Electrónica,Barcelona,29.99,3
+PED-00204,2025-09-29,Mancuernas 5kg,Deportes,Valencia,22.5,4
+PED-00784,2025-12-07,Cuaderno A5,Papelería,Valencia,4.99,2
+PED-00585,2025-09-26,Ratón inalámbrico,Electrónica,Bilbao,24.5,4
+PED-00725,2025-07-27,Teclado mecánico,Electrónica,Sevilla,79.9,4
+PED-00578,2025-06-22,Bicicleta estática,Deportes,Bilbao,199.0,5
+PED-00792,2025-01-13,Cafetera italiana,Hogar,Sevilla,34.9,1
+PED-00748,2025-02-16,Teclado mecánico,Electrónica,Madrid,79.9,3
+PED-00180,2025-06-09,Auriculares Bluetooth,Electrónica,Bilbao,29.99,4
+PED-00343,2025-01-14,Cuaderno A5,Papelería,Barcelona,4.99,1
+PED-00682,2025-12-29,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00615,2025-10-21,Cuaderno A5,Papelería,Barcelona,4.99,5
+PED-00277,2025-03-06,Auriculares Bluetooth,Electrónica,Bilbao,29.99,5
+PED-00042,2025-10-04,Ratón inalámbrico,Electrónica,Bilbao,24.5,1
+PED-00109,2025-07-31,Ratón inalámbrico,Electrónica,Madrid,24.5,2
+PED-00248,2025-06-28,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00407,2025-06-23,Lámpara LED,Hogar,Barcelona,19.99,3
+PED-00680,2025-06-03,Ratón inalámbrico,Electrónica,Sevilla,24.5,2
+PED-00218,2025-01-27,Ratón inalámbrico,Electrónica,Valencia,24.5,4
+PED-00418,2025-10-30,Lámpara LED,Hogar,Madrid,19.99,3
+PED-00302,2025-07-03,Bicicleta estática,Deportes,Bilbao,199.0,3
+PED-00389,2025-09-20,Monitor 24 pulgadas,Electrónica,Madrid,149.0,3
+PED-00079,2025-02-04,Bicicleta estática,Deportes,Barcelona,199.0,4
+PED-00738,2025-06-27,Set de bolígrafos,Papelería,Madrid,7.5,1
+PED-00674,2025-03-15,Lámpara LED,Hogar,,19.99,2
+PED-00148,2025-09-16,Set de bolígrafos,Papelería,Sevilla,7.5,5
+PED-00068,2025-10-04,Cuaderno A5,Papelería,Madrid,4.99,1
+PED-00791,2025-10-29,Cuaderno A5,Papelería,Bilbao,4.99,2
+PED-00402,2025-02-28,Lámpara LED,Hogar,Sevilla,19.99,1
+PED-00355,2025-03-06,Teclado mecánico,Electrónica,Valencia,79.9,5
+PED-00486,2025-08-26,Cuaderno A5,Papelería,Sevilla,4.99,2
+PED-00155,2025-12-22,Aspiradora de mano,Hogar,Barcelona,89.0,2
+PED-00012,2025-01-23,Lámpara LED,Hogar,Sevilla,19.99,5
+PED-00602,2025-06-26,Aspiradora de mano,Hogar,Barcelona,89.0,3
+PED-00356,2025-10-27,Cuaderno A5,Papelería,Bilbao,4.99,3
+PED-00190,2025-10-03,Bicicleta estática,Deportes,Sevilla,199.0,4
+PED-00324,2025-06-04,Set de bolígrafos,Papelería,Sevilla,7.5,1
+PED-00567,2025-05-28,Mancuernas 5kg,Deportes,Madrid,22.5,4
+PED-00535,2025-09-23,Cafetera italiana,Hogar,Valencia,34.9,1
+PED-00037,2025-11-25,Lámpara LED,Hogar,Valencia,19.99,1
+PED-00800,2025-05-05,Set de bolígrafos,Papelería,Bilbao,7.5,2
+PED-00616,2025-01-20,Set de bolígrafos,Papelería,Barcelona,7.5,4
+PED-00564,2025-05-16,Ratón inalámbrico,Electrónica,Valencia,24.5,4
+PED-00496,2025-05-17,Mancuernas 5kg,Deportes,Madrid,22.5,4
+PED-00447,2025-03-25,Ratón inalámbrico,Electrónica,Barcelona,24.5,5
+PED-00046,2025-09-06,Teclado mecánico,Electrónica,Madrid,79.9,5
+PED-00207,2025-04-29,Lámpara LED,Hogar,Madrid,19.99,2
+PED-00379,2025-01-04,Cafetera italiana,Hogar,Barcelona,34.9,2
+PED-00753,2025-10-11,Cafetera italiana,Hogar,Madrid,34.9,5
+PED-00534,2025-03-24,Ratón inalámbrico,Electrónica,Valencia,24.5,2
+PED-00515,2025-05-14,Lámpara LED,Hogar,Sevilla,19.99,2
+PED-00707,2025-06-30,Ratón inalámbrico,Electrónica,Barcelona,24.5,2
+PED-00799,2025-06-25,Auriculares Bluetooth,Electrónica,Madrid,29.99,2
+PED-00283,2025-10-01,Cuaderno A5,Papelería,Sevilla,4.99,3
+PED-00179,2025-06-09,Ratón inalámbrico,Electrónica,Madrid,24.5,5
+PED-00726,2025-09-01,Mancuernas 5kg,Deportes,Madrid,22.5,1
+PED-00511,2025-09-29,Ratón inalámbrico,Electrónica,Valencia,24.5,4
+PED-00417,2025-08-29,Teclado mecánico,Electrónica,Sevilla,79.9,3
+PED-00244,2025-01-11,Bicicleta estática,Deportes,Valencia,199.0,5
+PED-00174,2025-05-07,Auriculares Bluetooth,Electrónica,Barcelona,29.99,1
+PED-00372,2025-12-03,Ratón inalámbrico,Electrónica,Sevilla,24.5,2
+PED-00722,2025-02-10,Aspiradora de mano,Hogar,Valencia,89.0,-2
+PED-00668,2025-11-03,Esterilla de yoga,Deportes,Madrid,15.99,2
+PED-00566,2025-10-15,Bicicleta estática,Deportes,,199.0,3
+PED-00344,2025-05-02,Cafetera italiana,Hogar,Bilbao,34.9,3
+PED-00359,2025-12-26,Teclado mecánico,Electrónica,Madrid,79.9,5
+PED-00153,2025-06-21,Lámpara LED,Hogar,Valencia,19.99,5
+PED-00082,2025-12-03,Aspiradora de mano,Hogar,Bilbao,89.0,5
+PED-00621,2025-09-10,Mancuernas 5kg,Deportes,Barcelona,22.5,5
+PED-00290,2025-07-11,Cafetera italiana,Hogar,Sevilla,34.9,2
+PED-00763,2025-04-11,Bicicleta estática,Deportes,Sevilla,199.0,1
+PED-00100,2025-05-15,Cuaderno A5,Papelería,Barcelona,4.99,4
+PED-00083,2025-06-11,Mancuernas 5kg,Deportes,Valencia,22.5,2
+PED-00129,2025-04-09,Ratón inalámbrico,Electrónica,Sevilla,24.5,4
+PED-00723,2025-10-17,Esterilla de yoga,Deportes,Barcelona,15.99,2
+PED-00570,2025-02-19,Ratón inalámbrico,Electrónica,Sevilla,24.5,3
+PED-00712,2025-03-19,Set de bolígrafos,Papelería,Madrid,7.5,2
+PED-00533,2025-09-23,Teclado mecánico,Electrónica,Barcelona,79.9,3
+PED-00361,2025-07-31,Monitor 24 pulgadas,Electrónica,Valencia,149.0,4
+PED-00469,2025-11-08,Set de bolígrafos,Papelería,Bilbao,7.5,4
+PED-00353,2025-12-31,Esterilla de yoga,Deportes,Sevilla,15.99,1
+PED-00347,2025-02-02,Set de bolígrafos,Papelería,Sevilla,7.5,4
+PED-00729,2025-09-28,Teclado mecánico,Electrónica,Madrid,79.9,2
+PED-00723,2025-10-17,Esterilla de yoga,Deportes,Barcelona,15.99,2
+PED-00064,2025-04-09,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,5
+PED-00438,2025-07-12,Mancuernas 5kg,Deportes,Valencia,22.5,2
+PED-00458,2025-02-12,Lámpara LED,Hogar,Barcelona,19.99,3
+PED-00052,2025-04-26,Monitor 24 pulgadas,Electrónica,Madrid,149.0,3
+PED-00108,2025-03-21,Set de bolígrafos,Papelería,Barcelona,7.5,2
+PED-00666,2025-01-09,Bicicleta estática,Deportes,Barcelona,199.0,2
+PED-00099,2025-01-02,Auriculares Bluetooth,Electrónica,Valencia,29.99,2
+PED-00555,2025-11-12,Aspiradora de mano,Hogar,Sevilla,89.0,2
+PED-00678,2025-12-10,Cuaderno A5,Papelería,Sevilla,4.99,5
+PED-00266,2025-03-16,Mancuernas 5kg,Deportes,Sevilla,22.5,2
+PED-00487,2025-02-02,Ratón inalámbrico,Electrónica,Sevilla,24.5,1
+PED-00586,2025-12-15,Ratón inalámbrico,Electrónica,Barcelona,24.5,1
+PED-00340,2025-06-18,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,5
+PED-00328,2025-12-10,Cafetera italiana,Hogar,Bilbao,34.9,4
+PED-00677,2025-09-11,Mancuernas 5kg,Deportes,Madrid,22.5,3
+PED-00295,2025-04-29,Ratón inalámbrico,Electrónica,Sevilla,24.5,3
+PED-00386,2025-11-13,Ratón inalámbrico,Electrónica,Madrid,24.5,1
+PED-00198,2025-09-22,Auriculares Bluetooth,Electrónica,Barcelona,29.99,1
+PED-00476,2025-11-11,Auriculares Bluetooth,Electrónica,Valencia,29.99,2
+PED-00286,2025-02-16,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,-2
+PED-00760,2025-05-22,Aspiradora de mano,Hogar,Sevilla,89.0,3
+PED-00665,2025-02-27,Monitor 24 pulgadas,Electrónica,Madrid,149.0,4
+PED-00382,2025-09-29,Set de bolígrafos,Papelería,Barcelona,7.5,4
+PED-00435,2025-02-11,Cafetera italiana,Hogar,Bilbao,34.9,2
+PED-00467,2025-01-03,Bicicleta estática,Deportes,Madrid,199.0,1
+PED-00700,2025-10-16,Auriculares Bluetooth,Electrónica,Barcelona,29.99,2
+PED-00698,2025-02-20,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00091,2025-12-27,Mancuernas 5kg,Deportes,Valencia,22.5,5
+PED-00373,2025-06-29,Teclado mecánico,Electrónica,Bilbao,79.9,3
+PED-00110,2025-06-20,Set de bolígrafos,Papelería,Sevilla,7.5,2
+PED-00175,2025-03-20,Bicicleta estática,Deportes,Barcelona,199.0,2
+PED-00626,2025-11-24,Bicicleta estática,Deportes,Sevilla,199.0,4
+PED-00008,2025-01-04,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00271,2025-10-03,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00637,2025-04-24,Bicicleta estática,Deportes,Barcelona,199.0,2
+PED-00186,2025-11-28,Mancuernas 5kg,Deportes,Valencia,22.5,1
+PED-00249,2025-12-10,Cafetera italiana,Hogar,Madrid,34.9,2
+PED-00350,2025-12-04,Auriculares Bluetooth,Electrónica,Bilbao,29.99,3
+PED-00583,2025-05-16,Esterilla de yoga,Deportes,Bilbao,15.99,5
+PED-00664,2025-06-27,Esterilla de yoga,Deportes,Barcelona,15.99,3
+PED-00600,2025-05-21,Set de bolígrafos,Papelería,Valencia,7.5,1
+PED-00495,2025-09-12,Ratón inalámbrico,Electrónica,Sevilla,24.5,3
+PED-00011,2025-07-03,Teclado mecánico,Electrónica,Valencia,79.9,5
+PED-00498,2025-05-31,Mancuernas 5kg,Deportes,Valencia,22.5,1
+PED-00733,2025-01-09,Cafetera italiana,Hogar,Barcelona,34.9,5
+PED-00229,2025-03-30,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,1
+PED-00598,2025-12-27,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00658,2025-12-16,Teclado mecánico,Electrónica,Bilbao,79.9,2
+PED-00642,2025-09-28,Esterilla de yoga,Deportes,Valencia,15.99,1
+PED-00629,2025-06-15,Esterilla de yoga,Deportes,,15.99,1
+PED-00619,2025-10-18,Lámpara LED,Hogar,Bilbao,19.99,1
+PED-00114,2025-01-13,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,4
+PED-00721,2025-05-10,Mancuernas 5kg,Deportes,Valencia,22.5,-3
+PED-00264,2025-12-28,Mancuernas 5kg,Deportes,Valencia,22.5,4
+PED-00250,2025-07-30,Cafetera italiana,Hogar,Sevilla,34.9,3
+PED-00781,2025-12-21,Mancuernas 5kg,Deportes,Sevilla,22.5,5
+PED-00465,2025-01-20,Ratón inalámbrico,Electrónica,Valencia,24.5,4
+PED-00020,2025-12-16,Set de bolígrafos,Papelería,Madrid,7.5,5
+PED-00741,2025-01-16,Cafetera italiana,Hogar,Valencia,34.9,4
+PED-00348,2025-09-20,Cafetera italiana,Hogar,Bilbao,34.9,1
+PED-00479,2025-09-17,Mancuernas 5kg,Deportes,Bilbao,22.5,5
+PED-00151,2025-11-17,Esterilla de yoga,Deportes,Barcelona,15.99,3
+PED-00478,2025-07-04,Mancuernas 5kg,Deportes,Madrid,22.5,5
+PED-00022,2025-08-25,Ratón inalámbrico,Electrónica,Sevilla,24.5,3
+PED-00166,2025-07-21,Auriculares Bluetooth,Electrónica,Bilbao,29.99,5
+PED-00241,2025-02-11,Esterilla de yoga,Deportes,Bilbao,15.99,1
+PED-00626,2025-11-24,Bicicleta estática,Deportes,Sevilla,199.0,4
+PED-00176,2025-12-09,Esterilla de yoga,Deportes,Madrid,15.99,5
+PED-00623,2025-03-25,Cafetera italiana,Hogar,Sevilla,34.9,3
+PED-00779,2025-02-07,Aspiradora de mano,Hogar,Sevilla,89.0,5
+PED-00554,2025-02-19,Ratón inalámbrico,Electrónica,Madrid,24.5,3
+PED-00051,2025-09-22,Esterilla de yoga,Deportes,Sevilla,15.99,1
+PED-00494,2025-08-14,Set de bolígrafos,Papelería,Sevilla,7.5,3
+PED-00057,2025-05-02,Mancuernas 5kg,Deportes,Valencia,22.5,4
+PED-00399,2025-01-22,Set de bolígrafos,Papelería,,7.5,1
+PED-00775,2025-04-18,Set de bolígrafos,Papelería,Sevilla,7.5,3
+PED-00213,2025-12-29,Auriculares Bluetooth,Electrónica,Bilbao,29.99,2
+PED-00316,2025-12-12,Cuaderno A5,Papelería,Sevilla,4.99,5
+PED-00411,2025-03-16,Teclado mecánico,Electrónica,Valencia,79.9,2
+PED-00063,2025-07-26,Auriculares Bluetooth,Electrónica,Valencia,29.99,1
+PED-00072,2025-08-21,Lámpara LED,Hogar,Valencia,19.99,4
+PED-00421,2025-02-09,Lámpara LED,Hogar,Madrid,19.99,5
+PED-00237,2025-01-31,Teclado mecánico,Electrónica,Barcelona,79.9,3
+PED-00747,2025-07-19,Set de bolígrafos,Papelería,Valencia,7.5,3
+PED-00696,2025-10-01,Esterilla de yoga,Deportes,Valencia,15.99,3
+PED-00287,2025-12-27,Cuaderno A5,Papelería,Madrid,4.99,4
+PED-00628,2025-02-18,Cuaderno A5,Papelería,Barcelona,4.99,2
+PED-00445,2025-09-27,Mancuernas 5kg,Deportes,Madrid,22.5,3
+PED-00636,2025-03-02,Set de bolígrafos,Papelería,Valencia,7.5,3
+PED-00311,2025-08-01,Cafetera italiana,Hogar,Barcelona,34.9,2
+PED-00154,2025-03-12,Teclado mecánico,Electrónica,Barcelona,79.9,2
+PED-00026,2025-04-19,Teclado mecánico,Electrónica,Bilbao,79.9,3
+PED-00263,2025-03-20,Cuaderno A5,Papelería,Sevilla,4.99,3
+PED-00203,2025-10-25,Cuaderno A5,Papelería,,4.99,4
+PED-00183,2025-06-04,Set de bolígrafos,Papelería,Bilbao,7.5,1
+PED-00446,2025-03-09,Bicicleta estática,Deportes,Bilbao,199.0,4
+PED-00755,2025-07-31,Lámpara LED,Hogar,Sevilla,19.99,1
+PED-00076,2025-01-26,Auriculares Bluetooth,Electrónica,Bilbao,29.99,4
+PED-00308,2025-11-27,Cuaderno A5,Papelería,Madrid,4.99,3
+PED-00111,2025-03-23,Lámpara LED,Hogar,Madrid,19.99,4
+PED-00021,2025-03-29,Cuaderno A5,Papelería,Bilbao,4.99,2
+PED-00437,2025-12-29,Bicicleta estática,Deportes,,199.0,3
+PED-00424,2025-11-30,Bicicleta estática,Deportes,Barcelona,199.0,3
+PED-00047,2025-03-07,Ratón inalámbrico,Electrónica,Sevilla,24.5,5
+PED-00317,2025-02-16,Cafetera italiana,Hogar,Sevilla,34.9,1
+PED-00537,2025-11-17,Ratón inalámbrico,Electrónica,Valencia,24.5,5
+PED-00362,2025-08-01,Aspiradora de mano,Hogar,Madrid,89.0,3
+PED-00475,2025-03-15,Monitor 24 pulgadas,Electrónica,Valencia,149.0,4
+PED-00306,2025-06-30,Bicicleta estática,Deportes,Barcelona,199.0,2
+PED-00107,2025-10-14,Cafetera italiana,Hogar,Sevilla,34.9,5
+PED-00184,2025-01-22,Bicicleta estática,Deportes,Valencia,199.0,5
+PED-00767,2025-06-03,Ratón inalámbrico,Electrónica,Valencia,24.5,5
+PED-00387,2025-08-15,Lámpara LED,Hogar,Sevilla,19.99,4
+PED-00209,2025-04-21,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,3
+PED-00161,2025-08-03,Aspiradora de mano,Hogar,Bilbao,89.0,5
+PED-00588,2025-08-14,Auriculares Bluetooth,Electrónica,Valencia,29.99,4
+PED-00754,2025-06-16,Bicicleta estática,Deportes,Sevilla,199.0,1
+PED-00516,2025-05-27,Bicicleta estática,Deportes,Sevilla,199.0,2
+PED-00780,2025-10-26,Esterilla de yoga,Deportes,Sevilla,15.99,5
+PED-00505,2025-12-14,Mancuernas 5kg,Deportes,Barcelona,22.5,1
+PED-00655,2025-07-29,Lámpara LED,Hogar,Barcelona,19.99,2
+PED-00699,2025-07-09,Monitor 24 pulgadas,Electrónica,Valencia,149.0,4
+PED-00529,2025-11-25,Cafetera italiana,Hogar,Madrid,34.9,4
+PED-00104,2025-03-17,Mancuernas 5kg,Deportes,Sevilla,22.5,2
+PED-00364,2025-12-18,Ratón inalámbrico,Electrónica,Sevilla,24.5,1
+PED-00351,2025-11-26,Esterilla de yoga,Deportes,Madrid,15.99,1
+PED-00441,2025-01-10,Cafetera italiana,Hogar,Valencia,34.9,3
+PED-00605,2025-04-14,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,3
+PED-00716,2025-10-10,Mancuernas 5kg,Deportes,Sevilla,22.5,1
+PED-00662,2025-08-26,Lámpara LED,Hogar,Bilbao,19.99,4
+PED-00320,2025-11-23,Aspiradora de mano,Hogar,Valencia,89.0,1
+PED-00633,2025-07-04,Cuaderno A5,Papelería,Barcelona,4.99,1
+PED-00676,2025-10-30,Mancuernas 5kg,Deportes,Barcelona,22.5,4
+PED-00657,2025-08-18,Aspiradora de mano,Hogar,Sevilla,89.0,4
+PED-00338,2025-10-17,Ratón inalámbrico,Electrónica,Barcelona,24.5,1
+PED-00067,2025-10-09,Esterilla de yoga,Deportes,Madrid,15.99,1
+PED-00482,2025-01-09,Set de bolígrafos,Papelería,Valencia,7.5,1
+PED-00759,2025-03-16,Esterilla de yoga,Deportes,Madrid,15.99,2
+PED-00427,2025-02-13,Set de bolígrafos,Papelería,Bilbao,7.5,2
+PED-00304,2025-01-05,Lámpara LED,Hogar,Bilbao,19.99,1
+PED-00039,2025-05-15,Auriculares Bluetooth,Electrónica,Bilbao,29.99,2
+PED-00202,2025-07-27,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,3
+PED-00069,2025-03-27,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,4
+PED-00259,2025-01-15,Teclado mecánico,Electrónica,Bilbao,79.9,2
+PED-00049,2025-04-19,Aspiradora de mano,Hogar,Bilbao,89.0,2
+PED-00298,2025-08-15,Teclado mecánico,Electrónica,Valencia,79.9,5
+PED-00044,2025-07-05,Teclado mecánico,Electrónica,Valencia,79.9,2
+PED-00594,2025-06-25,Mancuernas 5kg,Deportes,Bilbao,22.5,3
+PED-00388,2025-08-15,Bicicleta estática,Deportes,Sevilla,199.0,3
+PED-00709,2025-11-25,Mancuernas 5kg,Deportes,Madrid,22.5,5
+PED-00267,2025-09-18,Bicicleta estática,Deportes,Barcelona,199.0,1
+PED-00119,2025-01-20,Lámpara LED,Hogar,Madrid,19.99,5
+PED-00517,2025-03-11,Teclado mecánico,Electrónica,Madrid,79.9,4
+PED-00638,2025-03-20,Esterilla de yoga,Deportes,Sevilla,15.99,5
+PED-00562,2025-11-02,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00541,2025-01-22,Bicicleta estática,Deportes,Madrid,199.0,1
+PED-00031,2025-07-05,Aspiradora de mano,Hogar,Barcelona,89.0,2
+PED-00252,2025-02-15,Esterilla de yoga,Deportes,Valencia,15.99,3
+PED-00602,2025-06-26,Aspiradora de mano,Hogar,Barcelona,89.0,3
+PED-00122,2025-04-08,Bicicleta estática,Deportes,Valencia,199.0,1
+PED-00272,2025-10-10,Cafetera italiana,Hogar,Bilbao,34.9,4
+PED-00590,2025-11-10,Mancuernas 5kg,Deportes,Sevilla,22.5,1
+PED-00617,2025-01-19,Ratón inalámbrico,Electrónica,Sevilla,24.5,4
+PED-00158,2025-08-04,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,5
+PED-00193,2025-08-26,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,5
+PED-00473,2025-09-13,Teclado mecánico,Electrónica,Bilbao,79.9,5
+PED-00630,2025-07-16,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00444,2025-06-01,Teclado mecánico,Electrónica,Madrid,79.9,5
+PED-00457,2025-12-31,Teclado mecánico,Electrónica,Bilbao,79.9,1
+PED-00326,2025-03-01,Esterilla de yoga,Deportes,Madrid,15.99,2
+PED-00782,2025-07-04,Auriculares Bluetooth,Electrónica,Bilbao,29.99,5
+PED-00278,2025-02-21,Cafetera italiana,Hogar,Sevilla,34.9,1
+PED-00177,2025-08-27,Monitor 24 pulgadas,Electrónica,Valencia,149.0,3
+PED-00540,2025-11-16,Cuaderno A5,Papelería,Bilbao,4.99,3
+PED-00210,2025-10-29,Set de bolígrafos,Papelería,Bilbao,7.5,5
+PED-00004,2025-01-17,Aspiradora de mano,Hogar,Madrid,89.0,1
+PED-00087,2025-10-16,Bicicleta estática,Deportes,Madrid,199.0,1
+PED-00410,2025-11-27,Cafetera italiana,Hogar,Barcelona,34.9,2
+PED-00280,2025-12-02,Aspiradora de mano,Hogar,Barcelona,89.0,1
+PED-00101,2025-12-28,Mancuernas 5kg,Deportes,Sevilla,22.5,5
+PED-00253,2025-03-01,Cafetera italiana,Hogar,Sevilla,34.9,5
+PED-00549,2025-06-24,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,2
+PED-00593,2025-06-10,Aspiradora de mano,Hogar,Barcelona,89.0,4
+PED-00238,2025-10-19,Bicicleta estática,Deportes,,199.0,4
+PED-00125,2025-02-05,Aspiradora de mano,Hogar,Valencia,89.0,5
+PED-00319,2025-12-11,Cafetera italiana,Hogar,Valencia,34.9,5
+PED-00574,2025-06-20,Ratón inalámbrico,Electrónica,,24.5,5
+PED-00289,2025-06-16,Auriculares Bluetooth,Electrónica,Madrid,29.99,3
+PED-00685,2025-05-11,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,3
+PED-00789,2025-10-25,Mancuernas 5kg,Deportes,Bilbao,22.5,2
+PED-00675,2025-06-03,Aspiradora de mano,Hogar,Valencia,89.0,1
+PED-00005,2025-04-30,Monitor 24 pulgadas,Electrónica,,149.0,5
+PED-00432,2025-11-28,Cuaderno A5,Papelería,Valencia,4.99,1
+PED-00550,2025-06-13,Cafetera italiana,Hogar,Valencia,34.9,0
+PED-00484,2025-06-20,Set de bolígrafos,Papelería,Barcelona,7.5,1
+PED-00503,2025-11-24,Lámpara LED,Hogar,Madrid,19.99,1
+PED-00160,2025-01-04,Esterilla de yoga,Deportes,Valencia,15.99,3
+PED-00357,2025-11-02,Aspiradora de mano,Hogar,Bilbao,89.0,3
+PED-00239,2025-08-28,Teclado mecánico,Electrónica,Valencia,79.9,4
+PED-00036,2025-01-06,Mancuernas 5kg,Deportes,Madrid,22.5,5
+PED-00206,2025-08-21,Set de bolígrafos,Papelería,Valencia,7.5,3
+PED-00409,2025-09-19,Mancuernas 5kg,Deportes,Barcelona,22.5,3
+PED-00460,2025-04-24,Teclado mecánico,Electrónica,Sevilla,79.9,3
+PED-00536,2025-04-11,Lámpara LED,Hogar,Bilbao,19.99,3
+PED-00404,2025-07-05,Set de bolígrafos,Papelería,Madrid,7.5,4
+PED-00027,2025-12-02,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,4
+PED-00345,2025-03-31,Auriculares Bluetooth,Electrónica,Valencia,29.99,1
+PED-00258,2025-05-28,Ratón inalámbrico,Electrónica,Sevilla,24.5,4
+PED-00659,2025-06-28,Cuaderno A5,Papelería,Madrid,4.99,2
+PED-00572,2025-11-05,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,4
+PED-00293,2025-11-09,Teclado mecánico,Electrónica,Sevilla,79.9,5
+PED-00488,2025-04-14,Lámpara LED,Hogar,Madrid,19.99,2
+PED-00693,2025-09-03,Set de bolígrafos,Papelería,Barcelona,7.5,5
+PED-00164,2025-06-22,Aspiradora de mano,Hogar,,89.0,2
+PED-00369,2025-12-07,Cafetera italiana,Hogar,Sevilla,34.9,1
+PED-00214,2025-01-24,Lámpara LED,Hogar,Madrid,19.99,5
+PED-00634,2025-03-02,Cuaderno A5,Papelería,Sevilla,4.99,3
+PED-00165,2025-03-07,Esterilla de yoga,Deportes,Bilbao,15.99,5
+PED-00115,2025-05-23,Cafetera italiana,Hogar,Madrid,34.9,3
+PED-00720,2025-05-04,Ratón inalámbrico,Electrónica,Barcelona,24.5,5
+PED-00663,2025-07-14,Mancuernas 5kg,Deportes,Barcelona,22.5,2
+PED-00415,2025-11-22,Cuaderno A5,Papelería,,4.99,3
+PED-00366,2025-07-10,Teclado mecánico,Electrónica,Barcelona,79.9,5
+PED-00735,2025-03-25,Lámpara LED,Hogar,Bilbao,19.99,2
+PED-00019,2025-07-01,Cafetera italiana,Hogar,Barcelona,34.9,3
+PED-00644,2025-04-14,Mancuernas 5kg,Deportes,Bilbao,22.5,5
+PED-00077,2025-09-29,Mancuernas 5kg,Deportes,Barcelona,22.5,1
+PED-00197,2025-11-02,Lámpara LED,Hogar,Valencia,19.99,5
+PED-00187,2025-09-08,Aspiradora de mano,Hogar,Madrid,89.0,4
+PED-00242,2025-06-15,Aspiradora de mano,Hogar,Bilbao,89.0,3
+PED-00024,2025-06-16,Cuaderno A5,Papelería,Madrid,4.99,2
+PED-00485,2025-10-07,Cafetera italiana,Hogar,Valencia,34.9,2
+PED-00750,2025-02-14,Ratón inalámbrico,Electrónica,Barcelona,24.5,4
+PED-00023,2025-12-19,Cuaderno A5,Papelería,Bilbao,4.99,2
+PED-00610,2025-06-19,Aspiradora de mano,Hogar,Sevilla,89.0,1
+PED-00261,2025-10-10,Auriculares Bluetooth,Electrónica,Sevilla,29.99,1
+PED-00509,2025-03-20,Bicicleta estática,Deportes,Sevilla,199.0,3
+PED-00743,2025-08-10,Aspiradora de mano,Hogar,Barcelona,89.0,5
+PED-00481,2025-07-18,Cuaderno A5,Papelería,Valencia,4.99,3
+PED-00371,2025-10-23,Teclado mecánico,Electrónica,Bilbao,79.9,2
+PED-00646,2025-03-01,Esterilla de yoga,Deportes,Barcelona,15.99,5
+PED-00521,2025-12-30,Set de bolígrafos,Papelería,Barcelona,7.5,3
+PED-00053,2025-10-29,Auriculares Bluetooth,Electrónica,Bilbao,29.99,2
+PED-00545,2025-10-07,Cuaderno A5,Papelería,Valencia,4.99,3
+PED-00131,2025-07-27,Lámpara LED,Hogar,Bilbao,19.99,1
+PED-00081,2025-01-21,Bicicleta estática,Deportes,Bilbao,199.0,1
+PED-00189,2025-04-01,Aspiradora de mano,Hogar,,89.0,3
+PED-00764,2025-06-05,Ratón inalámbrico,Electrónica,Madrid,24.5,4
+PED-00647,2025-02-16,Esterilla de yoga,Deportes,Bilbao,15.99,4
+PED-00686,2025-02-10,Cuaderno A5,Papelería,Sevilla,4.99,3
+PED-00477,2025-08-02,Bicicleta estática,Deportes,Barcelona,199.0,1
+PED-00185,2025-12-05,Aspiradora de mano,Hogar,Valencia,89.0,1
+PED-00510,2025-08-16,Cafetera italiana,Hogar,Madrid,34.9,5
+PED-00234,2025-11-17,Lámpara LED,Hogar,Bilbao,19.99,2
+PED-00673,2025-12-11,Bicicleta estática,Deportes,Valencia,199.0,2
+PED-00040,2025-02-24,Mancuernas 5kg,Deportes,Valencia,22.5,5
+PED-00322,2025-10-15,Bicicleta estática,Deportes,Valencia,199.0,5
+PED-00752,2025-02-22,Aspiradora de mano,Hogar,Madrid,89.0,1
+PED-00365,2025-02-13,Teclado mecánico,Electrónica,Madrid,79.9,4
+PED-00135,2025-03-28,Esterilla de yoga,Deportes,Madrid,15.99,3
+PED-00033,2025-03-20,Teclado mecánico,Electrónica,Barcelona,79.9,4
+PED-00695,2025-06-14,Mancuernas 5kg,Deportes,Valencia,22.5,4
+PED-00776,2025-02-05,Set de bolígrafos,Papelería,Sevilla,7.5,4
+PED-00220,2025-10-23,Teclado mecánico,Electrónica,Madrid,79.9,-1
+PED-00506,2025-11-08,Ratón inalámbrico,Electrónica,Sevilla,24.5,1
+PED-00762,2025-11-17,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,5
+PED-00016,2025-04-27,Cuaderno A5,Papelería,Valencia,4.99,1
+PED-00395,2025-01-04,Teclado mecánico,Electrónica,Sevilla,79.9,4
+PED-00691,2025-04-17,Esterilla de yoga,Deportes,Valencia,15.99,3
+PED-00740,2025-11-11,Bicicleta estática,Deportes,Bilbao,199.0,4
+PED-00605,2025-04-14,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,3
+PED-00448,2025-08-13,Ratón inalámbrico,Electrónica,Madrid,24.5,4
+PED-00400,2025-02-09,Esterilla de yoga,Deportes,Valencia,15.99,5
+PED-00384,2025-06-09,Cafetera italiana,Hogar,Valencia,34.9,5
+PED-00656,2025-11-27,Cuaderno A5,Papelería,,4.99,3
+PED-00796,2025-06-28,Esterilla de yoga,Deportes,Sevilla,15.99,1
+PED-00513,2025-01-14,Teclado mecánico,Electrónica,Barcelona,79.9,4
+PED-00133,2025-11-07,Bicicleta estática,Deportes,Valencia,199.0,4
+PED-00539,2025-10-25,Bicicleta estática,Deportes,Barcelona,199.0,2
+PED-00573,2025-01-21,Mancuernas 5kg,Deportes,Madrid,22.5,1
+PED-00401,2025-10-21,Aspiradora de mano,Hogar,Sevilla,89.0,4
+PED-00265,2025-08-30,Esterilla de yoga,Deportes,Barcelona,15.99,4
+PED-00268,2025-08-01,Lámpara LED,Hogar,Valencia,19.99,5
+PED-00790,2025-07-11,Esterilla de yoga,Deportes,Sevilla,15.99,4
+PED-00558,2025-09-13,Esterilla de yoga,Deportes,Valencia,15.99,4
+PED-00084,2025-06-10,Cuaderno A5,Papelería,Barcelona,4.99,3
+PED-00006,2025-10-15,Auriculares Bluetooth,Electrónica,Barcelona,29.99,5
+PED-00565,2025-01-24,Cafetera italiana,Hogar,Sevilla,34.9,1
+PED-00582,2025-12-19,Lámpara LED,Hogar,Madrid,19.99,5
+PED-00363,2025-06-10,Aspiradora de mano,Hogar,Valencia,89.0,3
+PED-00007,2025-04-23,Aspiradora de mano,Hogar,Sevilla,89.0,5
+PED-00746,2025-03-20,Lámpara LED,Hogar,Sevilla,19.99,2
+PED-00724,2025-12-17,Lámpara LED,Hogar,Madrid,19.99,1
+PED-00604,2025-12-02,Esterilla de yoga,Deportes,Valencia,15.99,4
+PED-00337,2025-01-26,Auriculares Bluetooth,Electrónica,Valencia,29.99,2
+PED-00380,2025-12-03,Bicicleta estática,Deportes,Sevilla,199.0,1
+PED-00342,2025-05-09,Mancuernas 5kg,Deportes,Barcelona,22.5,1
+PED-00493,2025-07-08,Teclado mecánico,Electrónica,Sevilla,79.9,4
+PED-00029,2025-05-07,Ratón inalámbrico,Electrónica,Bilbao,24.5,5
+PED-00312,2025-10-04,Ratón inalámbrico,Electrónica,Valencia,24.5,5
+PED-00314,2025-06-01,Esterilla de yoga,Deportes,Valencia,15.99,1
+PED-00233,2025-08-21,Set de bolígrafos,Papelería,Madrid,7.5,2
+PED-00060,2025-04-08,Aspiradora de mano,Hogar,Madrid,89.0,1
+PED-00571,2025-10-13,Cafetera italiana,Hogar,Valencia,34.9,2
+PED-00474,2025-11-20,Auriculares Bluetooth,Electrónica,,29.99,5
+PED-00045,2025-05-04,Auriculares Bluetooth,Electrónica,Bilbao,29.99,1
+PED-00126,2025-12-06,Cafetera italiana,Hogar,Madrid,34.9,3
+PED-00030,2025-10-27,Lámpara LED,Hogar,,19.99,5
+PED-00123,2025-08-12,Set de bolígrafos,Papelería,Madrid,7.5,5
+PED-00772,2025-07-06,Aspiradora de mano,Hogar,Madrid,89.0,5
+PED-00608,2025-01-26,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,2
+PED-00374,2025-05-23,Teclado mecánico,Electrónica,Bilbao,79.9,2
+PED-00653,2025-12-25,Cafetera italiana,Hogar,Madrid,34.9,5
+PED-00358,2025-09-16,Esterilla de yoga,Deportes,Bilbao,15.99,4
+PED-00159,2025-01-11,Set de bolígrafos,Papelería,Bilbao,7.5,4
+PED-00765,2025-11-14,Cafetera italiana,Hogar,Sevilla,34.9,3
+PED-00684,2025-09-29,Mancuernas 5kg,Deportes,Barcelona,22.5,4
+PED-00349,2025-09-15,Esterilla de yoga,Deportes,Barcelona,15.99,5
+PED-00333,2025-12-18,Teclado mecánico,Electrónica,Valencia,79.9,5
+PED-00428,2025-05-07,Auriculares Bluetooth,Electrónica,Sevilla,29.99,4
+PED-00391,2025-09-27,Esterilla de yoga,Deportes,Valencia,15.99,1
+PED-00538,2025-02-17,Mancuernas 5kg,Deportes,Bilbao,22.5,2
+PED-00301,2025-02-24,Esterilla de yoga,Deportes,Barcelona,15.99,4
+PED-00201,2025-01-09,Esterilla de yoga,Deportes,Madrid,15.99,3
+PED-00168,2025-08-25,Ratón inalámbrico,Electrónica,Barcelona,24.5,1
+PED-00671,2025-09-15,Ratón inalámbrico,Electrónica,Valencia,24.5,2
+PED-00607,2025-11-12,Teclado mecánico,Electrónica,,79.9,2
+PED-00414,2025-10-24,Bicicleta estática,Deportes,Sevilla,199.0,5
+PED-00795,2025-08-22,Cafetera italiana,Hogar,Barcelona,34.9,5
+PED-00591,2025-03-12,Set de bolígrafos,Papelería,Bilbao,7.5,2
+PED-00472,2025-11-15,Cuaderno A5,Papelería,Sevilla,4.99,1
+PED-00262,2025-02-28,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,1
+PED-00525,2025-10-10,Esterilla de yoga,Deportes,Barcelona,15.99,5
+PED-00318,2025-10-02,Lámpara LED,Hogar,Madrid,19.99,4
+PED-00086,2025-02-07,Cafetera italiana,Hogar,Madrid,34.9,4
+PED-00667,2025-02-21,Teclado mecánico,Electrónica,Bilbao,79.9,1
+PED-00157,2025-08-27,Mancuernas 5kg,Deportes,Sevilla,22.5,1
+PED-00620,2025-05-26,Cafetera italiana,Hogar,Sevilla,34.9,5
+PED-00412,2025-11-05,Ratón inalámbrico,Electrónica,Barcelona,24.5,1
+PED-00797,2025-12-23,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00766,2025-06-21,Esterilla de yoga,Deportes,Sevilla,15.99,5
+PED-00514,2025-07-18,Mancuernas 5kg,Deportes,Bilbao,22.5,1
+PED-00294,2025-05-04,Cuaderno A5,Papelería,Sevilla,4.99,5
+PED-00519,2025-06-27,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00654,2025-02-05,Auriculares Bluetooth,Electrónica,Sevilla,29.99,1
+PED-00062,2025-08-28,Aspiradora de mano,Hogar,Madrid,89.0,1
+PED-00041,2025-04-12,Bicicleta estática,Deportes,Barcelona,199.0,3
+PED-00221,2025-10-16,Ratón inalámbrico,Electrónica,Valencia,24.5,1
+PED-00269,2025-01-02,Lámpara LED,Hogar,Valencia,19.99,3
+PED-00015,2025-04-09,Bicicleta estática,Deportes,Madrid,199.0,1
+PED-00070,2025-04-20,Esterilla de yoga,Deportes,Sevilla,15.99,1
+PED-00018,2025-11-22,Esterilla de yoga,Deportes,Valencia,15.99,2
+PED-00075,2025-10-05,Bicicleta estática,Deportes,Madrid,199.0,3
+PED-00483,2025-05-04,Cafetera italiana,Hogar,Madrid,34.9,5
+PED-00177,2025-08-27,Monitor 24 pulgadas,Electrónica,Valencia,149.0,3
+PED-00375,2025-10-15,Aspiradora de mano,Hogar,Bilbao,89.0,5
+PED-00431,2025-06-23,Aspiradora de mano,Hogar,Bilbao,89.0,1
+PED-00397,2025-04-28,Set de bolígrafos,Papelería,Bilbao,7.5,5
+PED-00597,2025-06-02,Mancuernas 5kg,Deportes,Barcelona,22.5,3
+PED-00325,2025-01-24,Ratón inalámbrico,Electrónica,Madrid,24.5,3
+PED-00622,2025-05-20,Esterilla de yoga,Deportes,Barcelona,15.99,1
+PED-00013,2025-07-13,Teclado mecánico,Electrónica,Madrid,79.9,5
+PED-00595,2025-12-15,Cuaderno A5,Papelería,Valencia,4.99,5
+PED-00512,2025-11-29,Cafetera italiana,Hogar,Valencia,34.9,2
+PED-00247,2025-08-12,Bicicleta estática,Deportes,Sevilla,199.0,1
+PED-00745,2025-05-07,Lámpara LED,Hogar,Madrid,19.99,1
+PED-00396,2025-03-08,Ratón inalámbrico,Electrónica,Sevilla,24.5,5
+PED-00650,2025-08-25,Mancuernas 5kg,Deportes,Valencia,22.5,1
+PED-00246,2025-08-15,Cuaderno A5,Papelería,Valencia,4.99,2
+PED-00056,2025-01-17,Teclado mecánico,Electrónica,Valencia,79.9,1
+PED-00303,2025-06-01,Set de bolígrafos,Papelería,Madrid,7.5,4
+PED-00402,2025-02-28,Lámpara LED,Hogar,Sevilla,19.99,1
+PED-00194,2025-07-14,Cuaderno A5,Papelería,Valencia,4.99,1
+PED-00522,2025-04-25,Mancuernas 5kg,Deportes,Madrid,22.5,2
+PED-00531,2025-10-10,Ratón inalámbrico,Electrónica,Bilbao,24.5,2
+PED-00211,2025-02-21,Lámpara LED,Hogar,Barcelona,19.99,-1
+PED-00309,2025-01-18,Esterilla de yoga,Deportes,Bilbao,15.99,3
+PED-00028,2025-08-23,Cuaderno A5,Papelería,Barcelona,4.99,3
+PED-00292,2025-04-03,Cuaderno A5,Papelería,Barcelona,4.99,2
+PED-00255,2025-01-28,Aspiradora de mano,Hogar,Barcelona,89.0,5
+PED-00087,2025-10-16,Bicicleta estática,Deportes,Madrid,199.0,1
+PED-00690,2025-12-10,Set de bolígrafos,Papelería,Bilbao,7.5,2
+PED-00683,2025-10-15,Auriculares Bluetooth,Electrónica,Sevilla,29.99,4
+PED-00568,2025-08-19,Mancuernas 5kg,Deportes,Bilbao,22.5,3
+PED-00783,2025-02-13,Cuaderno A5,Papelería,Madrid,4.99,2
+PED-00613,2025-04-13,Cuaderno A5,Papelería,Valencia,4.99,3
+PED-00773,2025-10-31,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,2
+PED-00774,2025-10-09,Cuaderno A5,Papelería,Madrid,4.99,4
+PED-00127,2025-06-08,Mancuernas 5kg,Deportes,Sevilla,22.5,3
+PED-00785,2025-11-10,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00103,2025-01-19,Mancuernas 5kg,Deportes,Valencia,22.5,5
+PED-00089,2025-06-28,Ratón inalámbrico,Electrónica,Madrid,24.5,2
+PED-00223,2025-11-02,Bicicleta estática,Deportes,Bilbao,199.0,2
+PED-00454,2025-08-03,Mancuernas 5kg,Deportes,Barcelona,22.5,2
+PED-00692,2025-04-19,Auriculares Bluetooth,Electrónica,Barcelona,29.99,1
+PED-00156,2025-08-01,Teclado mecánico,Electrónica,Sevilla,79.9,3
+PED-00609,2025-04-30,Cuaderno A5,Papelería,Madrid,4.99,1
+PED-00718,2025-01-09,Lámpara LED,Hogar,Bilbao,19.99,4
+PED-00451,2025-05-03,Mancuernas 5kg,Deportes,Valencia,22.5,4
+PED-00169,2025-07-14,Lámpara LED,Hogar,Valencia,19.99,2
+PED-00601,2025-12-13,Bicicleta estática,Deportes,Bilbao,199.0,4
+PED-00577,2025-07-21,Ratón inalámbrico,Electrónica,Bilbao,24.5,3
+PED-00544,2025-11-24,Bicicleta estática,Deportes,Madrid,199.0,4
+PED-00071,2025-07-14,Ratón inalámbrico,Electrónica,Madrid,24.5,4
+PED-00147,2025-06-12,Bicicleta estática,Deportes,Sevilla,199.0,5
+PED-00137,2025-05-01,Teclado mecánico,Electrónica,Valencia,79.9,2
+PED-00392,2025-07-22,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,1
+PED-00141,2025-12-23,Set de bolígrafos,Papelería,Sevilla,7.5,4
+PED-00307,2025-05-09,Bicicleta estática,Deportes,Barcelona,199.0,1
+PED-00377,2025-12-03,Bicicleta estática,Deportes,Valencia,199.0,1
+PED-00630,2025-07-16,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00106,2025-04-18,Cafetera italiana,Hogar,Barcelona,34.9,1
+PED-00732,2025-10-16,Mancuernas 5kg,Deportes,Madrid,22.5,2
+PED-00092,2025-09-28,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00798,2025-06-03,Teclado mecánico,Electrónica,Madrid,79.9,1
+PED-00235,2025-02-28,Aspiradora de mano,Hogar,Bilbao,89.0,2
+PED-00073,2025-10-12,Set de bolígrafos,Papelería,Sevilla,7.5,2
+PED-00490,2025-10-06,Aspiradora de mano,Hogar,Sevilla,89.0,3
+PED-00606,2025-12-23,Mancuernas 5kg,Deportes,Valencia,22.5,2
+PED-00433,2025-02-18,Cafetera italiana,Hogar,Bilbao,34.9,4
+PED-00124,2025-12-18,Mancuernas 5kg,Deportes,Barcelona,22.5,3
+PED-00640,2025-12-07,Mancuernas 5kg,Deportes,Barcelona,22.5,2
+PED-00009,2025-05-23,Cafetera italiana,Hogar,Barcelona,34.9,2
+PED-00778,2025-12-04,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00456,2025-09-04,Cuaderno A5,Papelería,Valencia,4.99,5
+PED-00532,2025-08-10,Ratón inalámbrico,Electrónica,Bilbao,24.5,1
+PED-00232,2025-04-29,Auriculares Bluetooth,Electrónica,Valencia,29.99,3
+PED-00627,2025-06-17,Mancuernas 5kg,Deportes,Madrid,22.5,4
+PED-00080,2025-10-19,Teclado mecánico,Electrónica,Barcelona,79.9,5
+PED-00489,2025-06-11,Auriculares Bluetooth,Electrónica,Valencia,29.99,5
+PED-00219,2025-02-03,Teclado mecánico,Electrónica,Sevilla,79.9,4
+PED-00002,2025-04-25,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,1
+PED-00694,2025-04-15,Set de bolígrafos,Papelería,Sevilla,7.5,2
+PED-00094,2025-03-01,Lámpara LED,Hogar,Madrid,19.99,5
+PED-00652,2025-02-07,Bicicleta estática,Deportes,Madrid,199.0,4
+PED-00240,2025-09-14,Lámpara LED,Hogar,Bilbao,19.99,4
+PED-00690,2025-12-10,Set de bolígrafos,Papelería,Bilbao,7.5,2
+PED-00406,2025-09-26,Aspiradora de mano,Hogar,,89.0,4
+PED-00054,2025-04-23,Bicicleta estática,Deportes,Madrid,199.0,1
+PED-00713,2025-08-22,Mancuernas 5kg,Deportes,Valencia,22.5,1
+PED-00381,2025-11-21,Ratón inalámbrico,Electrónica,Madrid,24.5,1
+PED-00761,2025-02-09,Esterilla de yoga,Deportes,Valencia,15.99,3
+PED-00257,2025-04-15,Auriculares Bluetooth,Electrónica,Valencia,29.99,5
+PED-00370,2025-11-04,Lámpara LED,Hogar,Valencia,19.99,3
+PED-00660,2025-07-21,Mancuernas 5kg,Deportes,Bilbao,22.5,2
+PED-00281,2025-05-16,Esterilla de yoga,Deportes,Valencia,15.99,5
+PED-00163,2025-08-12,Lámpara LED,Hogar,Sevilla,19.99,1
+PED-00310,2025-03-09,Set de bolígrafos,Papelería,Madrid,7.5,3
+PED-00687,2025-10-02,Teclado mecánico,Electrónica,Barcelona,79.9,1
+PED-00208,2025-03-03,Cafetera italiana,Hogar,Bilbao,34.9,2
+PED-00714,2025-11-23,Bicicleta estática,Deportes,Bilbao,199.0,4
+PED-00001,2025-02-27,Cuaderno A5,Papelería,Madrid,4.99,3
+PED-00468,2025-04-21,Lámpara LED,Hogar,Barcelona,19.99,5
+PED-00736,2025-07-19,Bicicleta estática,Deportes,Bilbao,199.0,3
+PED-00162,2025-04-23,Bicicleta estática,Deportes,Sevilla,199.0,2
+PED-00128,2025-12-23,Aspiradora de mano,Hogar,Valencia,89.0,5
+PED-00017,2025-02-21,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,3
+PED-00471,2025-01-25,Teclado mecánico,Electrónica,Barcelona,79.9,4
+PED-00102,2025-02-27,Auriculares Bluetooth,Electrónica,Madrid,29.99,2
+PED-00048,2025-05-16,Ratón inalámbrico,Electrónica,Bilbao,24.5,5
+PED-00050,2025-06-09,Set de bolígrafos,Papelería,Sevilla,7.5,3
+PED-00352,2025-07-25,Esterilla de yoga,Deportes,Sevilla,15.99,1
+PED-00777,2025-11-21,Ratón inalámbrico,Electrónica,Valencia,24.5,2
+PED-00749,2025-07-04,Esterilla de yoga,Deportes,Valencia,15.99,1
+PED-00134,2025-08-15,Esterilla de yoga,Deportes,Barcelona,15.99,5
+PED-00679,2025-12-23,Cafetera italiana,Hogar,Sevilla,34.9,4
+PED-00561,2025-01-25,Cafetera italiana,Hogar,Madrid,34.9,3
+PED-00346,2025-08-04,Ratón inalámbrico,Electrónica,Bilbao,24.5,1
+PED-00291,2025-09-29,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,5
+PED-00331,2025-12-20,Auriculares Bluetooth,Electrónica,Valencia,29.99,2
+PED-00742,2025-04-27,Esterilla de yoga,Deportes,Valencia,15.99,5
+PED-00770,2025-12-22,Set de bolígrafos,Papelería,Sevilla,7.5,5
+PED-00217,2025-09-03,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00440,2025-12-10,Cuaderno A5,Papelería,,4.99,5
+PED-00734,2025-12-31,Ratón inalámbrico,Electrónica,Sevilla,24.5,1
+PED-00408,2025-02-09,Ratón inalámbrico,Electrónica,Bilbao,24.5,1
+PED-00548,2025-08-01,Esterilla de yoga,Deportes,Sevilla,15.99,4
+PED-00065,2025-03-13,Esterilla de yoga,Deportes,Sevilla,15.99,-1
+PED-00367,2025-10-28,Auriculares Bluetooth,Electrónica,Bilbao,29.99,5
+PED-00794,2025-03-14,Set de bolígrafos,Papelería,Valencia,7.5,3
+PED-00470,2025-05-28,Teclado mecánico,Electrónica,Barcelona,79.9,3
+PED-00731,2025-01-24,Lámpara LED,Hogar,Madrid,19.99,3
+PED-00003,2025-10-07,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00596,2025-04-09,Esterilla de yoga,Deportes,Barcelona,15.99,3
+PED-00336,2025-12-06,Teclado mecánico,Electrónica,Barcelona,79.9,5
+PED-00500,2025-11-05,Esterilla de yoga,Deportes,Sevilla,15.99,2
+PED-00466,2025-03-13,Set de bolígrafos,Papelería,Sevilla,7.5,4
+PED-00378,2025-05-20,Ratón inalámbrico,Electrónica,Valencia,24.5,3
+PED-00285,2025-02-05,Bicicleta estática,Deportes,Barcelona,199.0,3
+PED-00528,2025-10-22,Aspiradora de mano,Hogar,Madrid,89.0,2
+PED-00413,2025-11-18,Ratón inalámbrico,Electrónica,Sevilla,24.5,4
+PED-00096,2025-06-25,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,3
+PED-00649,2025-08-22,Aspiradora de mano,Hogar,Bilbao,89.0,1
+PED-00078,2025-02-11,Mancuernas 5kg,Deportes,Barcelona,22.5,1
+PED-00463,2025-07-11,Teclado mecánico,Electrónica,Barcelona,79.9,1
+PED-00385,2025-02-13,Bicicleta estática,Deportes,Madrid,199.0,2
+PED-00425,2025-09-01,Bicicleta estática,Deportes,Bilbao,199.0,2
+PED-00643,2025-02-27,Bicicleta estática,Deportes,Madrid,199.0,5
+PED-00276,2025-12-06,Aspiradora de mano,Hogar,Barcelona,89.0,4
+PED-00715,2025-09-07,Cuaderno A5,Papelería,Madrid,4.99,1
+PED-00592,2025-06-16,Mancuernas 5kg,Deportes,Sevilla,22.5,0
+PED-00146,2025-08-26,Ratón inalámbrico,Electrónica,Bilbao,24.5,5
+PED-00787,2025-02-24,Aspiradora de mano,Hogar,Madrid,89.0,1
+PED-00403,2025-03-29,Cafetera italiana,Hogar,Bilbao,34.9,4
+PED-00730,2025-12-21,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,4
+PED-00330,2025-11-12,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00150,2025-05-07,Lámpara LED,Hogar,Valencia,19.99,5
+PED-00256,2025-11-15,Cafetera italiana,Hogar,Sevilla,34.9,4
+PED-00136,2025-12-06,Mancuernas 5kg,Deportes,Bilbao,22.5,3
+PED-00130,2025-03-31,Cuaderno A5,Papelería,Bilbao,4.99,5
+PED-00672,2025-10-22,Set de bolígrafos,Papelería,Valencia,7.5,5
+PED-00284,2025-09-07,Cuaderno A5,Papelería,Bilbao,4.99,1
+PED-00708,2025-10-07,Set de bolígrafos,Papelería,Sevilla,7.5,2
+PED-00422,2025-09-17,Bicicleta estática,Deportes,Sevilla,199.0,4
+PED-00139,2025-09-01,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,1
+PED-00098,2025-11-21,Teclado mecánico,Electrónica,Sevilla,79.9,3
+PED-00527,2025-09-03,Set de bolígrafos,Papelería,Bilbao,7.5,4
+PED-00274,2025-07-16,Bicicleta estática,Deportes,Barcelona,199.0,4
+PED-00744,2025-07-14,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00297,2025-12-13,Lámpara LED,Hogar,Bilbao,19.99,2
+PED-00757,2025-03-28,Mancuernas 5kg,Deportes,Sevilla,22.5,2
+PED-00332,2025-08-16,Esterilla de yoga,Deportes,Barcelona,15.99,3
+PED-00751,2025-10-13,Esterilla de yoga,Deportes,Bilbao,15.99,5
+PED-00552,2025-06-13,Teclado mecánico,Electrónica,Barcelona,79.9,4
+PED-00612,2025-07-28,Ratón inalámbrico,Electrónica,Sevilla,24.5,4
+PED-00288,2025-12-22,Ratón inalámbrico,Electrónica,Valencia,24.5,1
+PED-00546,2025-05-06,Esterilla de yoga,Deportes,Sevilla,15.99,3
+PED-00717,2025-09-29,Auriculares Bluetooth,Electrónica,Valencia,29.99,5
+PED-00584,2025-01-27,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,4
+PED-00061,2025-08-09,Cuaderno A5,Papelería,Valencia,4.99,4
+PED-00710,2025-02-08,Auriculares Bluetooth,Electrónica,Madrid,29.99,1
+PED-00212,2025-07-04,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,3
+PED-00143,2025-08-06,Teclado mecánico,Electrónica,Barcelona,79.9,2
+PED-00631,2025-06-18,Lámpara LED,Hogar,Valencia,19.99,5
+PED-00170,2025-06-17,Esterilla de yoga,Deportes,Valencia,15.99,4
+PED-00439,2025-12-26,Cuaderno A5,Papelería,Bilbao,4.99,1
+PED-00648,2025-08-21,Auriculares Bluetooth,Electrónica,Barcelona,29.99,5
+PED-00625,2025-10-18,Lámpara LED,Hogar,Barcelona,19.99,2
+PED-00360,2025-04-21,Set de bolígrafos,Papelería,Sevilla,7.5,4
+PED-00706,2025-11-25,Esterilla de yoga,Deportes,Sevilla,15.99,4
+PED-00603,2025-05-28,Auriculares Bluetooth,Electrónica,Madrid,29.99,3
+PED-00215,2025-12-24,Lámpara LED,Hogar,Barcelona,19.99,4
+PED-00243,2025-02-16,Auriculares Bluetooth,Electrónica,Barcelona,29.99,5
+PED-00305,2025-09-12,Bicicleta estática,Deportes,Valencia,199.0,2
+PED-00450,2025-05-26,Bicicleta estática,Deportes,Sevilla,199.0,2
+PED-00090,2025-05-26,Cafetera italiana,Hogar,Barcelona,34.9,4
+PED-00357,2025-11-02,Aspiradora de mano,Hogar,Bilbao,89.0,3
+PED-00270,2025-10-24,Bicicleta estática,Deportes,Sevilla,199.0,2
+PED-00461,2025-08-01,Auriculares Bluetooth,Electrónica,,29.99,4
+PED-00756,2025-10-14,Set de bolígrafos,Papelería,,7.5,5
+PED-00305,2025-09-12,Bicicleta estática,Deportes,Valencia,199.0,2
+PED-00254,2025-12-03,Auriculares Bluetooth,Electrónica,Bilbao,29.99,4
+PED-00670,2025-10-04,Monitor 24 pulgadas,Electrónica,Barcelona,149.0,1
+PED-00105,2025-06-07,Auriculares Bluetooth,Electrónica,Valencia,29.99,-1
+PED-00436,2025-06-08,Cafetera italiana,Hogar,Sevilla,34.9,2
+PED-00224,2025-07-14,Mancuernas 5kg,Deportes,Sevilla,22.5,4
+PED-00560,2025-05-04,Esterilla de yoga,Deportes,Barcelona,15.99,5
+PED-00452,2025-07-08,Monitor 24 pulgadas,Electrónica,Bilbao,149.0,4
+PED-00737,2025-03-13,Aspiradora de mano,Hogar,Madrid,89.0,5
+PED-00043,2025-06-15,Bicicleta estática,Deportes,Sevilla,199.0,1
+PED-00556,2025-06-17,Ratón inalámbrico,Electrónica,Bilbao,24.5,3
+PED-00376,2025-11-26,Cuaderno A5,Papelería,Bilbao,4.99,1
+PED-00557,2025-03-23,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,5
+PED-00275,2025-06-12,Auriculares Bluetooth,Electrónica,Sevilla,29.99,4
+PED-00117,2025-10-02,Cuaderno A5,Papelería,Valencia,4.99,1
+PED-00587,2025-12-25,Bicicleta estática,Deportes,Madrid,199.0,2
+PED-00116,2025-11-25,Cafetera italiana,Hogar,Bilbao,34.9,4
+PED-00117,2025-10-02,Cuaderno A5,Papelería,Valencia,4.99,1
+PED-00563,2025-01-05,Mancuernas 5kg,Deportes,Madrid,22.5,4
+PED-00508,2025-07-16,Cafetera italiana,Hogar,Bilbao,34.9,1
+PED-00580,2025-01-09,Esterilla de yoga,Deportes,Valencia,15.99,3
+PED-00469,2025-11-08,Set de bolígrafos,Papelería,Bilbao,7.5,4
+PED-00173,2025-04-25,Cafetera italiana,Hogar,Madrid,34.9,1
+PED-00786,2025-12-13,Cuaderno A5,Papelería,Sevilla,4.99,3
+PED-00793,2025-08-01,Lámpara LED,Hogar,Madrid,19.99,1
+PED-00231,2025-11-01,Set de bolígrafos,Papelería,Sevilla,7.5,3
+PED-00282,2025-07-23,Set de bolígrafos,Papelería,Madrid,7.5,3
+PED-00034,2025-02-02,Bicicleta estática,Deportes,Sevilla,199.0,4
+PED-00300,2025-06-04,Esterilla de yoga,Deportes,Barcelona,15.99,4
+PED-00226,2025-11-14,Bicicleta estática,Deportes,Madrid,199.0,5
+PED-00032,2025-09-10,Mancuernas 5kg,Deportes,Madrid,22.5,1
+PED-00579,2025-09-08,Mancuernas 5kg,Deportes,Bilbao,22.5,3
+PED-00085,2025-03-09,Aspiradora de mano,Hogar,Valencia,89.0,4
+PED-00172,2025-01-10,Esterilla de yoga,Deportes,Bilbao,15.99,1
+PED-00501,2025-08-16,Set de bolígrafos,Papelería,Valencia,7.5,4
+PED-00455,2025-03-12,Bicicleta estática,Deportes,Valencia,199.0,1
+PED-00728,2025-11-27,Aspiradora de mano,Hogar,Valencia,89.0,5
+PED-00426,2025-08-19,Auriculares Bluetooth,Electrónica,Madrid,29.99,3
+PED-00504,2025-11-23,Cuaderno A5,Papelería,Sevilla,4.99,3
+PED-00702,2025-08-02,Bicicleta estática,Deportes,Valencia,199.0,2
+PED-00419,2025-02-07,Mancuernas 5kg,Deportes,Valencia,22.5,4
+PED-00507,2025-02-04,Ratón inalámbrico,Electrónica,Barcelona,24.5,3
+PED-00669,2025-01-23,Set de bolígrafos,Papelería,Sevilla,7.5,4
+PED-00518,2025-08-16,Ratón inalámbrico,Electrónica,Madrid,24.5,3
+PED-00576,2025-06-17,Ratón inalámbrico,Electrónica,Bilbao,24.5,3
+PED-00394,2025-05-11,Ratón inalámbrico,Electrónica,Valencia,24.5,3
+PED-00200,2025-12-20,Monitor 24 pulgadas,Electrónica,Sevilla,149.0,4
+PED-00140,2025-08-01,Esterilla de yoga,Deportes,Bilbao,15.99,2
+PED-00497,2025-08-09,Teclado mecánico,Electrónica,Bilbao,79.9,2
+PED-00010,2025-02-22,Cafetera italiana,Hogar,Madrid,34.9,4
+PED-00368,2025-12-10,Cafetera italiana,Hogar,Madrid,34.9,4
+PED-00055,2025-11-20,Set de bolígrafos,Papelería,Madrid,7.5,2
+PED-00635,2025-07-27,Ratón inalámbrico,Electrónica,Bilbao,24.5,3
+PED-00462,2025-07-11,Mancuernas 5kg,Deportes,Barcelona,22.5,4
+PED-00323,2025-11-28,Monitor 24 pulgadas,Electrónica,Madrid,149.0,4
+PED-00192,2025-02-14,Monitor 24 pulgadas,Electrónica,Valencia,149.0,4
+PED-00144,2025-09-23,Set de bolígrafos,Papelería,Sevilla,7.5,1
+PED-00296,2025-05-11,Esterilla de yoga,Deportes,Madrid,15.99,4
+PED-00502,2025-06-30,Auriculares Bluetooth,Electrónica,Bilbao,29.99,4
+PED-00171,2025-08-04,Lámpara LED,Hogar,Valencia,19.99,1
+PED-00569,2025-12-15,Bicicleta estática,Deportes,Bilbao,199.0,1
+PED-00178,2025-11-07,Ratón inalámbrico,Electrónica,Bilbao,24.5,1
+PED-00661,2025-04-25,Set de bolígrafos,Papelería,Madrid,7.5,1
+PED-00361,2025-07-31,Monitor 24 pulgadas,Electrónica,Valencia,149.0,4
+PED-00551,2025-07-09,Ratón inalámbrico,Electrónica,Bilbao,24.5,5
+PED-00651,2025-05-11,Aspiradora de mano,Hogar,Madrid,89.0,2
+PED-00499,2025-06-17,Teclado mecánico,Electrónica,Valencia,79.9,3
+PED-00191,2025-10-31,Aspiradora de mano,Hogar,,89.0,3
+PED-00434,2025-05-10,Lámpara LED,Hogar,Bilbao,19.99,2
+PED-00393,2025-04-15,Auriculares Bluetooth,Electrónica,Valencia,29.99,2
+PED-00589,2025-07-31,Ratón inalámbrico,Electrónica,Barcelona,24.5,4
+PED-00142,2025-05-05,Aspiradora de mano,Hogar,Barcelona,89.0,1
+PED-00611,2025-03-12,Cuaderno A5,Papelería,Madrid,4.99,5
+PED-00429,2025-09-25,Mancuernas 5kg,Deportes,Bilbao,22.5,2
+PED-00398,2025-07-01,Cuaderno A5,Papelería,Madrid,4.99,4
+PED-00524,2025-10-11,Cafetera italiana,Hogar,Bilbao,34.9,3
+PED-00145,2025-05-08,Mancuernas 5kg,Deportes,Madrid,22.5,4
+PED-00711,2025-03-12,Aspiradora de mano,Hogar,Barcelona,89.0,1
+PED-00383,2025-08-21,Aspiradora de mano,Hogar,Valencia,89.0,2
+PED-00188,2025-11-22,Cafetera italiana,Hogar,Sevilla,34.9,2
+PED-00120,2025-06-26,Aspiradora de mano,Hogar,Valencia,89.0,4
+PED-00313,2025-05-20,Mancuernas 5kg,Deportes,Barcelona,22.5,3
+PED-00245,2025-03-31,Auriculares Bluetooth,Electrónica,Sevilla,29.99,5
+PED-00121,2025-09-19,Bicicleta estática,Deportes,Madrid,199.0,4
+PED-00321,2025-04-30,Cuaderno A5,Papelería,Sevilla,4.99,1
+PED-00138,2025-03-17,Monitor 24 pulgadas,Electrónica,Madrid,149.0,1
+PED-00689,2025-02-07,Auriculares Bluetooth,Electrónica,Barcelona,29.99,5
